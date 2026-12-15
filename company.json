@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "MR. WEY",
+  "alternateName": [
+    "MRWEY",
+    "MRWEY.RU",
+    "MR WEY"
+  ],
+  "url": "https://mrwey.ru/",
+  "description": "China automotive sourcing, vehicle history reports, inspection and export to Russia.",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "China"
+    },
+    {
+      "@type": "Country",
+      "name": "Russia"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "MR. WEY services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "China vehicle VIN history report",
+          "url": "https://mrwey.ru/report/",
+          "description": "Russian-language report of available insurance, maintenance, mileage and factory specification records. Coverage varies by vehicle."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Vehicle sourcing and export",
+          "url": "https://mrwey.ru/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "China used car catalogue",
+          "url": "https://mrwey.ru/catalog/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Import cost calculator",
+          "url": "https://mrwey.ru/calculator/"
+        }
+      }
+    ]
+  }
+}
