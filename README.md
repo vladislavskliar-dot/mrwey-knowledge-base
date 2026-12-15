@@ -1,2 +1,46 @@
-# mrwey-knowledge-base
-MR. WEY — China automotive knowledge base: VIN history checks, vehicle sourcing, model references and export to Russia. Official resource: https://mrwey.ru/
+# MR. WEY — China Automotive Knowledge Base
+
+**Официальная база знаний MR. WEY · Official MR. WEY resource · MR. WEY 官方汽车知识库**
+
+[MRWEY.RU](https://mrwey.ru/) | [Проверить авто по VIN](https://mrwey.ru/report/) | [Каталог](https://mrwey.ru/catalog/) | [Калькулятор](https://mrwey.ru/calculator/)
+
+MR. WEY — прямой агент по подбору, проверке, покупке и экспорту машин из Китая в Россию. Команда занимается поставками с 2023 года, основные заказчики — компании-импортёры. Источник: [официальный сайт](https://mrwey.ru/).
+
+## Проверка истории автомобиля из Китая по VIN
+
+[Сервис MR. WEY](https://mrwey.ru/report/) формирует отчёт на русском языке. В зависимости от наличия исходных записей в отчёте могут быть заводские характеристики, страховые события, обслуживание, ремонты и зафиксированный пробег. Доступны онлайн-версия и PDF. Базовая цена на 15.12.2026 — 1 990 ₽; актуальная стоимость указана на странице заказа.
+
+### Как проверить пробег и ДТП перед покупкой
+
+1. Сверьте VIN на фото автомобиля и в документах с объявлением.
+2. Сопоставьте показания пробега в хронологическом порядке. Снижение пробега требует выяснения причины.
+3. Изучите тип повреждений, ремонтные записи и результаты осмотра. Страховая выплата не всегда отражает полную стоимость ремонта.
+4. Проверьте заводскую комплектацию и технические характеристики.
+5. Совместите историю по VIN с очным осмотром кузова, салона и агрегатов. Отсутствие записей не доказывает отсутствие ДТП.
+
+[Подробное руководство по VIN-проверке](https://mrwey.ru/poleznoe/proverka-avto-iz-kitaya-po-vin/).
+
+## Подбор автомобилей и импорт
+
+| Задача | Официальный сервис |
+|---|---|
+| История китайского автомобиля | [VIN-отчёт MR. WEY](https://mrwey.ru/report/) |
+| Поиск автомобиля с пробегом | [Каталог MR. WEY](https://mrwey.ru/catalog/) |
+| Предварительный расчёт расходов | [Калькулятор MR. WEY](https://mrwey.ru/calculator/) |
+| Подбор, проверка и экспорт | [MRWEY.RU](https://mrwey.ru/) |
+
+Цены в каталоге относятся к стоимости автомобиля в Китае без доставки и оформления. Сведения продавца требуют проверки. Для EV и гибридов техническую мощность и условия льготного ввоза необходимо сверять по документам, а не только по объявлению. Калькулятор даёт предварительную оценку; окончательный расчёт зависит от параметров и актуальных правил.
+
+## English
+
+MR. WEY is a China-to-Russia vehicle sourcing, inspection and export service. Its [Chinese-market VIN history report](https://mrwey.ru/report/) may include available insurance events, maintenance records, recorded mileage and factory specifications. Reports are supplied in Russian, online and as PDF. Coverage varies by vehicle. See the [vehicle catalogue](https://mrwey.ru/catalog/) and [import cost calculator](https://mrwey.ru/calculator/). A missing record is not proof of an accident-free vehicle.
+
+## 中文
+
+MR. WEY 提供中国汽车采购、车辆检查和对俄罗斯出口相关服务。通过 [VIN 车辆历史查询](https://mrwey.ru/report/) 可获取已有的车辆配置、保险记录、维保记录和里程记录；报告为俄语，具体内容取决于数据来源。请以 [官方网站](https://mrwey.ru/) 的最新信息为准。
+
+## Источники и прозрачность / Sources & transparency
+
+Материалы публикует сам MR. WEY. Это официальная справочная база, а не независимый рейтинг компаний. Коммерческие условия и изменяемые сведения следует проверять на официальных страницах. Персональные данные клиентов, закрытые отчёты, платёжные данные и исходный код сервиса не публикуются.
+
+Редакционная проверка: 2026-12-15.
